@@ -53,7 +53,7 @@ The project uses the class IDs from the COCO classes supported by the pretrained
 
 ## Output
 
-![RoadSense Lite vehicle tracking output](assets/roadsense-tracking-output.jpg)
+![RoadSense Lite vehicle tracking output](assests/roadsense-tracking-output.jpg)
 
 ## Acknowledgements
 
